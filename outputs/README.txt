@@ -1,0 +1,1 @@
+This folder stores generated outputs like predictions and reports.
